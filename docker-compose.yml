@@ -1,0 +1,8 @@
+services:
+  alumnos-service:
+    build: .
+    image: alumnos-service-gradle:1.0.0
+    container_name: alumnos-service-gradle
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
