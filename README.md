@@ -207,3 +207,6 @@ Datos de conexión:
 | Password      | *(vacío)*                 |
 
 Al arrancar se crean las tablas automáticamente (`ddl-auto: create-drop`) y se cargan 5 alumnos de prueba.
+
+## Equipo
+-Ignacio (Duoc uc) - taller DevOps - agosto 2026
